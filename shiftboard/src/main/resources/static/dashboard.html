@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Shift Board - Dashboard</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>Dashboard</h1>
+    <div id="userinfo"></div>
+    <button id="logoutBtn">Logout</button>
+
+    <div id="adminSection" style="display:none;">
+        <h2>Create Shift (Admin)</h2>
+        <form id="shiftForm">
+            <select id="employeeSelect"></select>
+            <input id="date" type="date" required />
+            <input id="startTime" type="time" required />
+            <input id="endTime" type="time" required />
+            <button type="submit">Create</button>
+        </form>
+        <p id="createMsg" class="message"></p>
+    </div>
+
+    <h2>Shifts</h2>
+    <table id="shiftsTable">
+        <thead>
+        <tr><th>ID</th><th>Date</th><th>Start</th><th>End</th><th>Employee</th><th>Action</th></tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    <p id="tableMsg" class="message"></p>
+</div>
+<footer class="footer">
+    © 2025 Created by Prince Kumar
+</footer>
+
+
+<script src="/js/api.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

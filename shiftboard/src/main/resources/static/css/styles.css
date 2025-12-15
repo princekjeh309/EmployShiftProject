@@ -1,0 +1,184 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+  font-family: Arial, sans-serif;
+  background: #eaf2ff; /* soft light blue */
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+.container {
+  width: 800px;
+  margin: 40px auto;
+  background: #f8fbff; /* very light blue */
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h1, h2 {
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+/* =========================
+   INPUTS & SELECT
+========================= */
+input,
+select {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  margin: 12px 0;
+  font-size: 15px;
+
+  background: #ffffff;
+  border: 1px solid #c7d2fe;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 2px rgba(29,78,216,0.15);
+}
+
+/* =========================
+   BUTTONS (GLOBAL)
+========================= */
+button {
+  background: #1d4ed8; /* deep blue */
+  color: #ffffff;
+
+  padding: 14px 28px;
+  margin-top: 16px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: #1e40af;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   LOGOUT BUTTON
+========================= */
+#logoutBtn {
+  background: #ef4444;
+  padding: 12px 26px;
+  font-size: 15px;
+}
+
+#logoutBtn:hover {
+  background: #b91c1c;
+}
+
+/* =========================
+   CREATE BUTTON (EXTRA EMPHASIS)
+========================= */
+#createBtn {
+  padding: 16px 34px;
+  font-size: 17px;
+}
+
+/* =========================
+   MESSAGES
+========================= */
+.message {
+  margin-top: 10px;
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.error {
+  margin-top: 10px;
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* =========================
+   TABLE
+========================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 24px;
+  background: #f1f5ff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background: #1d4ed8;
+  color: #ffffff;
+  padding: 12px;
+  text-align: left;
+  font-size: 15px;
+}
+
+td {
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tr:nth-child(even) {
+  background: #e0e7ff;
+}
+
+/* =========================
+   TABLE ACTION BUTTONS
+========================= */
+.table-btn {
+  padding: 8px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  margin-right: 6px;
+}
+
+.btn-edit {
+  background: #22c55e;
+}
+
+.btn-edit:hover {
+  background: #16a34a;
+}
+
+.btn-delete {
+  background: #ef4444;
+}
+
+.btn-delete:hover {
+  background: #b91c1c;
+}
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  margin-top: 40px;
+  padding: 14px 0;
+
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+
+  color: #475569;
+  background: transparent;
+}
